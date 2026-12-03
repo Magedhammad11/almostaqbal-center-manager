@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+# local SQLite database is created on first run
+data/
+*.exe
+
